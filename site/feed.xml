@@ -9,9 +9,9 @@
             <link>https://cn.wsj.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 06:32:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 17:30:58 GMT</lastBuildDate>
         <atom:link href="https://cn.wsj.com/rss-news-and-feeds/zh-hans" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 06:32:00 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 17:30:58 GMT</pubDate>
         <copyright><![CDATA[Copyright &copy; Dow Jones &amp; Company, Inc.]]></copyright>
         <language><![CDATA[zh-cn]]></language>
         <category><![CDATA[新闻]]></category>
@@ -27,6 +27,13 @@
         <category><![CDATA[华尔街日报]]></category>
         <category><![CDATA[华尔街日报中文网]]></category>
         <category><![CDATA[Wall Street Journal]]></category>
+        <item>
+            <title><![CDATA[深谙造势之道：黄仁勋为何总能立于不败之地]]></title>
+            <description><![CDATA[<img width="1280" height="1600" src="https://images.wsj.net/im-94798287?size=0.8&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>无论已站上怎样的舞台，黄仁勋总想着迈向下一个更大的舞台。正如他的一位多年好友所说：“黄仁勋总能变出戏法，扭转局面。”</p>]]></description>
+            <link>https://cn.wsj.com/articles/jensen-huang-nvidia-ping-pong-rise-and-fall-d10428ac</link>
+            <guid isPermaLink="false">WP-WSJS-0004098163</guid>
+            <pubDate>Fri, 27 Nov 2026 07:39:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[美股反弹，科技股大涨]]></title>
             <description><![CDATA[<img width="1280" height="824" src="https://images.wsj.net/im-22450552?size=1.553&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>纳指收盘上涨2.3%，全周上涨6.7%，创七个月来最佳单周表现。道指上涨1.2%，标普500指数上涨1.6%。投资者暂时搁置对AI的担忧。</p>]]></description>
@@ -63,13 +70,6 @@
             <pubDate>Sat, 28 Nov 2026 00:25:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[欧洲已选定新任央行行长，他的执掌之路面临挑战]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-34007841?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>西班牙技术官员德科斯被选定出任下一任欧洲央行行长。</p>]]></description>
-            <link>https://cn.wsj.com/articles/europe-has-picked-a-new-central-bank-chief-hes-in-for-a-bumpy-ride-8a60387c</link>
-            <guid isPermaLink="false">WP-WSJS-0004097780</guid>
-            <pubDate>Thu, 26 Nov 2026 23:34:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[美国祭出破局一招，在与中国的AI博弈中占得上风]]></title>
             <description><![CDATA[<img width="1280" height="1280" src="https://images.wsj.net/im-90621636?size=1&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>美国政府通过更新出口规则，堵住了一个漏洞。此前，中国公司可借助这一漏洞远程使用海外、尤其是马来西亚的英伟达芯片，获取大量算力。</p>]]></description>
             <link>https://cn.wsj.com/articles/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-1e9a80d5</link>
@@ -98,18 +98,11 @@
             <pubDate>Fri, 27 Nov 2026 01:17:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[无房可租，房客难逐：透视西班牙住房危机]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-15290940?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>本周末，西班牙政府可能成为欧洲首个因住房成本问题而倒台的政府。近期围绕住房问题的大规模抗议活动促使左翼首相桑切斯宣布提前举行选举。</p>]]></description>
-            <link>https://cn.wsj.com/articles/spain-housing-crisis-1e57de90</link>
-            <guid isPermaLink="false">WP-WSJS-0004098100</guid>
-            <pubDate>Fri, 27 Nov 2026 05:49:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[深谙造势之道：黄仁勋为何总能立于不败之地]]></title>
-            <description><![CDATA[<img width="1280" height="1600" src="https://images.wsj.net/im-94798287?size=0.8&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>无论已站上怎样的舞台，黄仁勋总想着迈向下一个更大的舞台。正如他的一位多年好友所说：“黄仁勋总能变出戏法，扭转局面。”</p>]]></description>
-            <link>https://cn.wsj.com/articles/jensen-huang-nvidia-ping-pong-rise-and-fall-d10428ac</link>
-            <guid isPermaLink="false">WP-WSJS-0004098163</guid>
-            <pubDate>Fri, 27 Nov 2026 07:39:00 GMT</pubDate>
+            <title><![CDATA[欧洲已选定新任央行行长，他的执掌之路面临挑战]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-34007841?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>西班牙技术官员德科斯被选定出任下一任欧洲央行行长。</p>]]></description>
+            <link>https://cn.wsj.com/articles/europe-has-picked-a-new-central-bank-chief-hes-in-for-a-bumpy-ride-8a60387c</link>
+            <guid isPermaLink="false">WP-WSJS-0004097780</guid>
+            <pubDate>Thu, 26 Nov 2026 23:34:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[昔日许诺捐出收入的10%，如今他们已成为AI亿万富豪]]></title>
@@ -117,6 +110,13 @@
             <link>https://cn.wsj.com/articles/%E6%98%94%E6%97%A5%E8%AE%B8%E8%AF%BA%E6%8D%90%E5%87%BA%E6%94%B6%E5%85%A5%E7%9A%8410-%E5%A6%82%E4%BB%8A%E4%BB%96%E4%BB%AC%E5%B7%B2%E6%88%90%E4%B8%BAai%E4%BA%BF%E4%B8%87%E5%AF%8C%E8%B1%AA-1afc9271</link>
             <guid isPermaLink="false">WP-WSJS-0004098159</guid>
             <pubDate>Fri, 27 Nov 2026 06:47:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[无房可租，房客难逐：透视西班牙住房危机]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-15290940?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>本周末，西班牙政府可能成为欧洲首个因住房成本问题而倒台的政府。近期围绕住房问题的大规模抗议活动促使左翼首相桑切斯宣布提前举行选举。</p>]]></description>
+            <link>https://cn.wsj.com/articles/spain-housing-crisis-1e57de90</link>
+            <guid isPermaLink="false">WP-WSJS-0004098100</guid>
+            <pubDate>Fri, 27 Nov 2026 05:49:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[为何这么多大学生在读体育商业专业？]]></title>

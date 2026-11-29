@@ -1,9 +1,21 @@
 {
-  "generated_at": "2026-11-29T06:36:03.829454+00:00",
+  "generated_at": "2026-11-29T17:35:08.975456+00:00",
   "site_root": "site",
   "index": "index.html",
   "articles_dir": "articles",
   "items": [
+    {
+      "title": "深谙造势之道：黄仁勋为何总能立于不败之地",
+      "summary": "无论已站上怎样的舞台，黄仁勋总想着迈向下一个更大的舞台。正如他的一位多年好友所说：“黄仁勋总能变出戏法，扭转局面。”",
+      "link": "https://cn.wsj.com/articles/jensen-huang-nvidia-ping-pong-rise-and-fall-d10428ac",
+      "guid": "WP-WSJS-0004098163",
+      "pub_date": "Fri, 27 Nov 2026 07:39:00 GMT",
+      "image_url": "https://images.wsj.net/im-94798287?size=0.8&width=1280",
+      "snapshot": "articles/jensen-huang-nvidia-ping-pong-rise-and-fall-d104-adebeca6987d.html",
+      "captured": true,
+      "capture_title": "深谙造势之道：黄仁勋为何总能立于不败之地",
+      "error": ""
+    },
     {
       "title": "美股反弹，科技股大涨",
       "summary": "纳指收盘上涨2.3%，全周上涨6.7%，创七个月来最佳单周表现。道指上涨1.2%，标普500指数上涨1.6%。投资者暂时搁置对AI的担忧。",
@@ -65,18 +77,6 @@
       "error": ""
     },
     {
-      "title": "欧洲已选定新任央行行长，他的执掌之路面临挑战",
-      "summary": "西班牙技术官员德科斯被选定出任下一任欧洲央行行长。",
-      "link": "https://cn.wsj.com/articles/europe-has-picked-a-new-central-bank-chief-hes-in-for-a-bumpy-ride-8a60387c",
-      "guid": "WP-WSJS-0004097780",
-      "pub_date": "Thu, 26 Nov 2026 23:34:00 GMT",
-      "image_url": "https://images.wsj.net/im-34007841?size=1.501&width=1280",
-      "snapshot": "articles/europe-has-picked-a-new-central-bank-chief-hes-i-ffccd8b9c708.html",
-      "captured": true,
-      "capture_title": "欧洲已选定新任央行行长，他的执掌之路面临挑战",
-      "error": ""
-    },
-    {
       "title": "美国祭出破局一招，在与中国的AI博弈中占得上风",
       "summary": "美国政府通过更新出口规则，堵住了一个漏洞。此前，中国公司可借助这一漏洞远程使用海外、尤其是马来西亚的英伟达芯片，获取大量算力。",
       "link": "https://cn.wsj.com/articles/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-1e9a80d5",
@@ -125,27 +125,15 @@
       "error": ""
     },
     {
-      "title": "无房可租，房客难逐：透视西班牙住房危机",
-      "summary": "本周末，西班牙政府可能成为欧洲首个因住房成本问题而倒台的政府。近期围绕住房问题的大规模抗议活动促使左翼首相桑切斯宣布提前举行选举。",
-      "link": "https://cn.wsj.com/articles/spain-housing-crisis-1e57de90",
-      "guid": "WP-WSJS-0004098100",
-      "pub_date": "Fri, 27 Nov 2026 05:49:00 GMT",
-      "image_url": "https://images.wsj.net/im-15290940?size=1.501&width=1280",
-      "snapshot": "articles/spain-housing-crisis-1e57de90-cdaeb1bdd4f0.html",
+      "title": "欧洲已选定新任央行行长，他的执掌之路面临挑战",
+      "summary": "西班牙技术官员德科斯被选定出任下一任欧洲央行行长。",
+      "link": "https://cn.wsj.com/articles/europe-has-picked-a-new-central-bank-chief-hes-in-for-a-bumpy-ride-8a60387c",
+      "guid": "WP-WSJS-0004097780",
+      "pub_date": "Thu, 26 Nov 2026 23:34:00 GMT",
+      "image_url": "https://images.wsj.net/im-34007841?size=1.501&width=1280",
+      "snapshot": "articles/europe-has-picked-a-new-central-bank-chief-hes-i-ffccd8b9c708.html",
       "captured": true,
-      "capture_title": "无房可租，房客难逐：透视西班牙住房危机",
-      "error": ""
-    },
-    {
-      "title": "深谙造势之道：黄仁勋为何总能立于不败之地",
-      "summary": "无论已站上怎样的舞台，黄仁勋总想着迈向下一个更大的舞台。正如他的一位多年好友所说：“黄仁勋总能变出戏法，扭转局面。”",
-      "link": "https://cn.wsj.com/articles/jensen-huang-nvidia-ping-pong-rise-and-fall-d10428ac",
-      "guid": "WP-WSJS-0004098163",
-      "pub_date": "Fri, 27 Nov 2026 07:39:00 GMT",
-      "image_url": "https://images.wsj.net/im-94798287?size=0.8&width=1280",
-      "snapshot": "articles/jensen-huang-nvidia-ping-pong-rise-and-fall-d104-adebeca6987d.html",
-      "captured": true,
-      "capture_title": "深谙造势之道：黄仁勋为何总能立于不败之地",
+      "capture_title": "欧洲已选定新任央行行长，他的执掌之路面临挑战",
       "error": ""
     },
     {
@@ -158,6 +146,18 @@
       "snapshot": "articles/e6-98-94-e6-97-a5-e8-ae-b8-e8-af-ba-e6-8d-90-e5--432f6c851c86.html",
       "captured": true,
       "capture_title": "昔日许诺捐出收入的10%，如今他们已成为AI亿万富豪",
+      "error": ""
+    },
+    {
+      "title": "无房可租，房客难逐：透视西班牙住房危机",
+      "summary": "本周末，西班牙政府可能成为欧洲首个因住房成本问题而倒台的政府。近期围绕住房问题的大规模抗议活动促使左翼首相桑切斯宣布提前举行选举。",
+      "link": "https://cn.wsj.com/articles/spain-housing-crisis-1e57de90",
+      "guid": "WP-WSJS-0004098100",
+      "pub_date": "Fri, 27 Nov 2026 05:49:00 GMT",
+      "image_url": "https://images.wsj.net/im-15290940?size=1.501&width=1280",
+      "snapshot": "articles/spain-housing-crisis-1e57de90-cdaeb1bdd4f0.html",
+      "captured": true,
+      "capture_title": "无房可租，房客难逐：透视西班牙住房危机",
       "error": ""
     },
     {
