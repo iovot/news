@@ -9,9 +9,9 @@
             <link>https://cn.wsj.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 17:30:58 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 23:50:31 GMT</lastBuildDate>
         <atom:link href="https://cn.wsj.com/rss-news-and-feeds/zh-hans" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 17:30:58 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 23:50:31 GMT</pubDate>
         <copyright><![CDATA[Copyright &copy; Dow Jones &amp; Company, Inc.]]></copyright>
         <language><![CDATA[zh-cn]]></language>
         <category><![CDATA[新闻]]></category>
@@ -35,11 +35,18 @@
             <pubDate>Fri, 27 Nov 2026 07:39:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美股反弹，科技股大涨]]></title>
-            <description><![CDATA[<img width="1280" height="824" src="https://images.wsj.net/im-22450552?size=1.553&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>纳指收盘上涨2.3%，全周上涨6.7%，创七个月来最佳单周表现。道指上涨1.2%，标普500指数上涨1.6%。投资者暂时搁置对AI的担忧。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BC%B9-%E7%A7%91%E6%8A%80%E8%82%A1%E5%A4%A7%E6%B6%A8-3616f8f2</link>
-            <guid isPermaLink="false">WP-WSJS-0004099352</guid>
-            <pubDate>Sat, 28 Nov 2026 00:49:00 GMT</pubDate>
+            <title><![CDATA[特朗普救不了美股，但这一招或许可以]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-90220358?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>投资者担心AI支出放缓，但这或许能止住抛售潮。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E7%89%B9%E6%9C%97%E6%99%AE%E6%95%91%E4%B8%8D%E4%BA%86%E7%BE%8E%E8%82%A1-%E4%BD%86%E8%BF%99%E4%B8%80%E6%8B%9B%E6%88%96%E8%AE%B8%E5%8F%AF%E4%BB%A5-b5cd0913</link>
+            <guid isPermaLink="false">WP-WSJS-0004098399</guid>
+            <pubDate>Fri, 27 Nov 2026 11:42:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[保守党赢得西班牙大选，为与强硬右翼联合执政铺平道路]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-67799572?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>西班牙保守派政党人民党在周日的议会选举中赢得最多席位，结束了工人社会党籍首相桑切斯长达八年的任期。</p>]]></description>
+            <link>https://cn.wsj.com/articles/conservatives-take-lead-in-spanish-elections-1dcb2b6e</link>
+            <guid isPermaLink="false">WP-WSJS-0004100504</guid>
+            <pubDate>Sun, 29 Nov 2026 23:37:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[中国股市走高，北京释放进一步稳市信号]]></title>
@@ -54,13 +61,6 @@
             <link>https://cn.wsj.com/articles/%E5%AF%B9%E5%8D%8E%E6%96%B0%E5%85%B3%E7%A8%8E%E6%88%96%E7%A0%B4%E5%9D%8F%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%B1%80%E9%9D%A2-648fa96b</link>
             <guid isPermaLink="false">WP-WSJS-0004096956</guid>
             <pubDate>Thu, 26 Nov 2026 10:40:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[亚洲AI热潮似乎依然强劲]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-75707582?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>受英伟达风波影响，股市剧烈震荡，但与AI相关的出口和投资仍在拉动增长，至少目前如此。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E5%9B%BE%E8%A7%A3%E4%BA%9A%E6%B4%B2ai%E7%83%AD%E6%BD%AE%E4%BC%BC%E4%B9%8E%E4%BE%9D%E7%84%B6%E5%BC%BA%E5%8A%B2-29089ac4</link>
-            <guid isPermaLink="false">WP-WSJS-0004098079</guid>
-            <pubDate>Fri, 27 Nov 2026 05:11:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[美国打击伊朗附近一艘试图突破封锁的船只]]></title>
@@ -84,11 +84,11 @@
             <pubDate>Thu, 26 Nov 2026 05:02:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[上海市委书记陈吉宁被查，曾被视为习近平潜在接班人选]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-73533904?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>习近平持续清洗政治局成员，昔日一手提拔的亲信遭到调查。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E9%99%88%E5%90%89%E5%AE%81%E8%A2%AB%E6%9F%A5-%E6%9B%BE%E8%A2%AB%E8%A7%86%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%BD%9C%E5%9C%A8%E6%8E%A5%E7%8F%AD%E4%BA%BA-5f812a46</link>
-            <guid isPermaLink="false">WP-WSJS-0004092886</guid>
-            <pubDate>Tue, 24 Nov 2026 23:44:00 GMT</pubDate>
+            <title><![CDATA[中国军队的威严表象与实战落差]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-74715193?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>一份基于对六个国家和地区逾百名官员访谈的新报告，勾勒出中国军队强大表象背后的短板。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD%E5%86%9B%E9%98%9F%E7%9A%84%E5%A8%81%E4%B8%A5%E8%A1%A8%E8%B1%A1%E4%B8%8E%E5%AE%9E%E6%88%98%E8%90%BD%E5%B7%AE-02ecbfda</link>
+            <guid isPermaLink="false">WP-WSJS-0004093367</guid>
+            <pubDate>Wed, 25 Nov 2026 02:15:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[又一个战时寒冬来临，基辅居民权衡是否最终该离开]]></title>

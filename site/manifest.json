@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:35:08.975456+00:00",
+  "generated_at": "2026-11-29T23:54:49.234504+00:00",
   "site_root": "site",
   "index": "index.html",
   "articles_dir": "articles",
@@ -17,15 +17,27 @@
       "error": ""
     },
     {
-      "title": "美股反弹，科技股大涨",
-      "summary": "纳指收盘上涨2.3%，全周上涨6.7%，创七个月来最佳单周表现。道指上涨1.2%，标普500指数上涨1.6%。投资者暂时搁置对AI的担忧。",
-      "link": "https://cn.wsj.com/articles/%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BC%B9-%E7%A7%91%E6%8A%80%E8%82%A1%E5%A4%A7%E6%B6%A8-3616f8f2",
-      "guid": "WP-WSJS-0004099352",
-      "pub_date": "Sat, 28 Nov 2026 00:49:00 GMT",
-      "image_url": "https://images.wsj.net/im-22450552?size=1.553&width=1280",
-      "snapshot": "articles/e7-be-8e-e8-82-a1-e5-8f-8d-e5-bc-b9--e7-a7-91-e6-082612bb519e.html",
+      "title": "特朗普救不了美股，但这一招或许可以",
+      "summary": "投资者担心AI支出放缓，但这或许能止住抛售潮。",
+      "link": "https://cn.wsj.com/articles/%E7%89%B9%E6%9C%97%E6%99%AE%E6%95%91%E4%B8%8D%E4%BA%86%E7%BE%8E%E8%82%A1-%E4%BD%86%E8%BF%99%E4%B8%80%E6%8B%9B%E6%88%96%E8%AE%B8%E5%8F%AF%E4%BB%A5-b5cd0913",
+      "guid": "WP-WSJS-0004098399",
+      "pub_date": "Fri, 27 Nov 2026 11:42:00 GMT",
+      "image_url": "https://images.wsj.net/im-90220358?size=1.501&width=1280",
+      "snapshot": "articles/e7-89-b9-e6-9c-97-e6-99-ae-e6-95-91-e4-b8-8d-e4--e88909000fe0.html",
       "captured": true,
-      "capture_title": "美股反弹，科技股大涨",
+      "capture_title": "特朗普救不了美股，但这一招或许可以",
+      "error": ""
+    },
+    {
+      "title": "保守党赢得西班牙大选，为与强硬右翼联合执政铺平道路",
+      "summary": "西班牙保守派政党人民党在周日的议会选举中赢得最多席位，结束了工人社会党籍首相桑切斯长达八年的任期。",
+      "link": "https://cn.wsj.com/articles/conservatives-take-lead-in-spanish-elections-1dcb2b6e",
+      "guid": "WP-WSJS-0004100504",
+      "pub_date": "Sun, 29 Nov 2026 23:37:00 GMT",
+      "image_url": "https://images.wsj.net/im-67799572?size=1.501&width=1280",
+      "snapshot": "articles/conservatives-take-lead-in-spanish-elections-1dc-ac15f0c36197.html",
+      "captured": true,
+      "capture_title": "保守党赢得西班牙大选，为与强硬右翼联合执政铺平道路 - WSJ",
       "error": ""
     },
     {
@@ -50,18 +62,6 @@
       "snapshot": "articles/e5-af-b9-e5-8d-8e-e6-96-b0-e5-85-b3-e7-a8-8e-e6--c0b9f55d646d.html",
       "captured": true,
       "capture_title": "对华新关税或破坏中美贸易休战局面",
-      "error": ""
-    },
-    {
-      "title": "亚洲AI热潮似乎依然强劲",
-      "summary": "受英伟达风波影响，股市剧烈震荡，但与AI相关的出口和投资仍在拉动增长，至少目前如此。",
-      "link": "https://cn.wsj.com/articles/%E5%9B%BE%E8%A7%A3%E4%BA%9A%E6%B4%B2ai%E7%83%AD%E6%BD%AE%E4%BC%BC%E4%B9%8E%E4%BE%9D%E7%84%B6%E5%BC%BA%E5%8A%B2-29089ac4",
-      "guid": "WP-WSJS-0004098079",
-      "pub_date": "Fri, 27 Nov 2026 05:11:00 GMT",
-      "image_url": "https://images.wsj.net/im-75707582?size=1.501&width=1280",
-      "snapshot": "articles/e5-9b-be-e8-a7-a3-e4-ba-9a-e6-b4-b2ai-e7-83-ad-e-f135a62ef603.html",
-      "captured": true,
-      "capture_title": "亚洲AI热潮似乎依然强劲",
       "error": ""
     },
     {
@@ -101,15 +101,15 @@
       "error": ""
     },
     {
-      "title": "上海市委书记陈吉宁被查，曾被视为习近平潜在接班人选",
-      "summary": "习近平持续清洗政治局成员，昔日一手提拔的亲信遭到调查。",
-      "link": "https://cn.wsj.com/articles/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E9%99%88%E5%90%89%E5%AE%81%E8%A2%AB%E6%9F%A5-%E6%9B%BE%E8%A2%AB%E8%A7%86%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%BD%9C%E5%9C%A8%E6%8E%A5%E7%8F%AD%E4%BA%BA-5f812a46",
-      "guid": "WP-WSJS-0004092886",
-      "pub_date": "Tue, 24 Nov 2026 23:44:00 GMT",
-      "image_url": "https://images.wsj.net/im-73533904?size=1.5&width=1280",
-      "snapshot": "articles/e4-b8-8a-e6-b5-b7-e5-b8-82-e5-a7-94-e4-b9-a6-e8--969c3bc6426a.html",
+      "title": "中国军队的威严表象与实战落差",
+      "summary": "一份基于对六个国家和地区逾百名官员访谈的新报告，勾勒出中国军队强大表象背后的短板。",
+      "link": "https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD%E5%86%9B%E9%98%9F%E7%9A%84%E5%A8%81%E4%B8%A5%E8%A1%A8%E8%B1%A1%E4%B8%8E%E5%AE%9E%E6%88%98%E8%90%BD%E5%B7%AE-02ecbfda",
+      "guid": "WP-WSJS-0004093367",
+      "pub_date": "Wed, 25 Nov 2026 02:15:00 GMT",
+      "image_url": "https://images.wsj.net/im-74715193?size=1.5&width=1280",
+      "snapshot": "articles/e4-b8-ad-e5-9b-bd-e5-86-9b-e9-98-9f-e7-9a-84-e5--d89f5273bf4a.html",
       "captured": true,
-      "capture_title": "上海市委书记陈吉宁被查，曾被视为习近平潜在接班人选",
+      "capture_title": "中国军队的威严表象与实战落差",
       "error": ""
     },
     {
@@ -305,15 +305,39 @@
       "error": ""
     },
     {
-      "title": "特朗普救不了美股，但这一招或许可以",
-      "summary": "投资者担心AI支出放缓，但这或许能止住抛售潮。",
-      "link": "https://cn.wsj.com/articles/%E7%89%B9%E6%9C%97%E6%99%AE%E6%95%91%E4%B8%8D%E4%BA%86%E7%BE%8E%E8%82%A1-%E4%BD%86%E8%BF%99%E4%B8%80%E6%8B%9B%E6%88%96%E8%AE%B8%E5%8F%AF%E4%BB%A5-b5cd0913",
-      "guid": "WP-WSJS-0004098399",
-      "pub_date": "Fri, 27 Nov 2026 11:42:00 GMT",
-      "image_url": "https://images.wsj.net/im-90220358?size=1.501&width=1280",
-      "snapshot": "articles/e7-89-b9-e6-9c-97-e6-99-ae-e6-95-91-e4-b8-8d-e4--e88909000fe0.html",
+      "title": "美股反弹，科技股大涨",
+      "summary": "纳指收盘上涨2.3%，全周上涨6.7%，创七个月来最佳单周表现。道指上涨1.2%，标普500指数上涨1.6%。投资者暂时搁置对AI的担忧。",
+      "link": "https://cn.wsj.com/articles/%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BC%B9-%E7%A7%91%E6%8A%80%E8%82%A1%E5%A4%A7%E6%B6%A8-3616f8f2",
+      "guid": "WP-WSJS-0004099352",
+      "pub_date": "Sat, 28 Nov 2026 00:49:00 GMT",
+      "image_url": "https://images.wsj.net/im-22450552?size=1.553&width=1280",
+      "snapshot": "articles/e7-be-8e-e8-82-a1-e5-8f-8d-e5-bc-b9--e7-a7-91-e6-082612bb519e.html",
       "captured": true,
-      "capture_title": "特朗普救不了美股，但这一招或许可以",
+      "capture_title": "美股反弹，科技股大涨",
+      "error": ""
+    },
+    {
+      "title": "亚洲AI热潮似乎依然强劲",
+      "summary": "受英伟达风波影响，股市剧烈震荡，但与AI相关的出口和投资仍在拉动增长，至少目前如此。",
+      "link": "https://cn.wsj.com/articles/%E5%9B%BE%E8%A7%A3%E4%BA%9A%E6%B4%B2ai%E7%83%AD%E6%BD%AE%E4%BC%BC%E4%B9%8E%E4%BE%9D%E7%84%B6%E5%BC%BA%E5%8A%B2-29089ac4",
+      "guid": "WP-WSJS-0004098079",
+      "pub_date": "Fri, 27 Nov 2026 05:11:00 GMT",
+      "image_url": "https://images.wsj.net/im-75707582?size=1.501&width=1280",
+      "snapshot": "articles/e5-9b-be-e8-a7-a3-e4-ba-9a-e6-b4-b2ai-e7-83-ad-e-f135a62ef603.html",
+      "captured": true,
+      "capture_title": "亚洲AI热潮似乎依然强劲",
+      "error": ""
+    },
+    {
+      "title": "上海市委书记陈吉宁被查，曾被视为习近平潜在接班人选",
+      "summary": "习近平持续清洗政治局成员，昔日一手提拔的亲信遭到调查。",
+      "link": "https://cn.wsj.com/articles/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E9%99%88%E5%90%89%E5%AE%81%E8%A2%AB%E6%9F%A5-%E6%9B%BE%E8%A2%AB%E8%A7%86%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%BD%9C%E5%9C%A8%E6%8E%A5%E7%8F%AD%E4%BA%BA-5f812a46",
+      "guid": "WP-WSJS-0004092886",
+      "pub_date": "Tue, 24 Nov 2026 23:44:00 GMT",
+      "image_url": "https://images.wsj.net/im-73533904?size=1.5&width=1280",
+      "snapshot": "articles/e4-b8-8a-e6-b5-b7-e5-b8-82-e5-a7-94-e4-b9-a6-e8--969c3bc6426a.html",
+      "captured": true,
+      "capture_title": "上海市委书记陈吉宁被查，曾被视为习近平潜在接班人选",
       "error": ""
     },
     {
@@ -410,18 +434,6 @@
       "snapshot": "articles/e8-a2-ab-e4-bf-84-e7-bd-97-e6-96-af-e6-8b-98-e6--18c1fdc8231a.html",
       "captured": true,
       "capture_title": "被俄罗斯拘押的日本记者的妻子呼吁释放其丈夫",
-      "error": ""
-    },
-    {
-      "title": "中国军队的威严表象与实战落差",
-      "summary": "一份基于对六个国家和地区逾百名官员访谈的新报告，勾勒出中国军队强大表象背后的短板。",
-      "link": "https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD%E5%86%9B%E9%98%9F%E7%9A%84%E5%A8%81%E4%B8%A5%E8%A1%A8%E8%B1%A1%E4%B8%8E%E5%AE%9E%E6%88%98%E8%90%BD%E5%B7%AE-02ecbfda",
-      "guid": "WP-WSJS-0004093367",
-      "pub_date": "Wed, 25 Nov 2026 02:15:00 GMT",
-      "image_url": "https://images.wsj.net/im-74715193?size=1.5&width=1280",
-      "snapshot": "articles/e4-b8-ad-e5-9b-bd-e5-86-9b-e9-98-9f-e7-9a-84-e5--d89f5273bf4a.html",
-      "captured": true,
-      "capture_title": "中国军队的威严表象与实战落差",
       "error": ""
     },
     {
@@ -1190,18 +1202,6 @@
       "snapshot": "articles/anthropic-mathematician-says-claude-has-solved-t-9acf270061f0.html",
       "captured": true,
       "capture_title": "Anthropic数学家称Claude攻克了数学界最著名难题",
-      "error": ""
-    },
-    {
-      "title": "普通人做些什么可以为银行服务中断做好准备",
-      "summary": "刚过去的一周给美国人提了个醒：银行也会像电网一样出现服务中断。对此，理财顾问给了一些建议。",
-      "link": "https://cn.wsj.com/articles/bank-outage-tips-3f2b125f",
-      "guid": "WP-WSJS-0004086447",
-      "pub_date": "Mon, 23 Nov 2026 00:43:00 GMT",
-      "image_url": "https://images.wsj.net/im-02033177?size=1.501&width=1280",
-      "snapshot": "articles/bank-outage-tips-3f2b125f-0a241348a4ff.html",
-      "captured": true,
-      "capture_title": "普通人做些什么可以为银行服务中断做好准备",
       "error": ""
     }
   ]
