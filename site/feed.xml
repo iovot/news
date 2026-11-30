@@ -9,9 +9,9 @@
             <link>https://cn.wsj.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 07:12:45 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 22:11:18 GMT</lastBuildDate>
         <atom:link href="https://cn.wsj.com/rss-news-and-feeds/zh-hans" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 30 Nov 2026 07:12:45 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 22:11:18 GMT</pubDate>
         <copyright><![CDATA[Copyright &copy; Dow Jones &amp; Company, Inc.]]></copyright>
         <language><![CDATA[zh-cn]]></language>
         <category><![CDATA[新闻]]></category>
@@ -119,18 +119,18 @@
             <pubDate>Mon, 30 Nov 2026 03:36:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[“上有老下有小”：夹心一代面临的沉重现实]]></title>
+            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-31186859?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>美国约有1,700万“夹心层”照护者。这个说法并不新鲜，但如今的照护要求与现实压力已今非昔比。</p>]]></description>
+            <link>https://cn.wsj.com/articles/sandwich-generation-personal-stories-769725de</link>
+            <guid isPermaLink="false">WP-WSJS-0004101290</guid>
+            <pubDate>Mon, 30 Nov 2026 11:28:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[一想到删照片就焦虑？你可能是数字囤积者]]></title>
             <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-70795150?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>长期囤积旧文件和未读邮件、不愿清理，可能增加遭受黑客攻击的风险。</p>]]></description>
             <link>https://cn.wsj.com/articles/digital-hoarding-cybersecurity-risks-ac8514a0</link>
             <guid isPermaLink="false">WP-WSJS-0004100966</guid>
             <pubDate>Mon, 30 Nov 2026 06:21:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[航校飞机频频丧失动力，根源是一种蓝色黏稠物]]></title>
-            <description><![CDATA[<img width="1280" height="960" src="https://images.wsj.net/im-69210777?size=1.333&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>奥本大学的一个小团队帮助揭露了一个影响全球约8,000架飞机的设计缺陷。</p>]]></description>
-            <link>https://cn.wsj.com/articles/blue-goo-flight-school-plane-crash-364acde2</link>
-            <guid isPermaLink="false">WP-WSJS-0004100938</guid>
-            <pubDate>Mon, 30 Nov 2026 06:41:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[投资者大举押注AI制药，却被生物学难倒]]></title>
@@ -147,11 +147,25 @@
             <pubDate>Mon, 30 Nov 2026 00:16:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[韩国启动数十亿美元出资催缴以稳定市场]]></title>
+            <title><![CDATA[航校飞机频频丧失动力，根源是一种蓝色黏稠物]]></title>
+            <description><![CDATA[<img width="1280" height="960" src="https://images.wsj.net/im-69210777?size=1.333&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>奥本大学的一个小团队帮助揭露了一个影响全球约8,000架飞机的设计缺陷。</p>]]></description>
+            <link>https://cn.wsj.com/articles/blue-goo-flight-school-plane-crash-364acde2</link>
+            <guid isPermaLink="false">WP-WSJS-0004100938</guid>
+            <pubDate>Mon, 30 Nov 2026 06:41:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[韩国股市大涨，此前数十亿美元资金催缴计划启动以稳定市场]]></title>
             <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-00389067?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>韩国已要求金融机构向六年前设立的一只市场稳定基金缴付此前承诺的出资，凸显出该国对股市波动日益加深的担忧。</p>]]></description>
             <link>https://cn.wsj.com/articles/south-korea-initiates-multibillion-dollar-capital-call-to-stabilize-markets-389145d0</link>
             <guid isPermaLink="false">WP-WSJS-0004100930</guid>
-            <pubDate>Mon, 30 Nov 2026 05:33:00 GMT</pubDate>
+            <pubDate>Mon, 30 Nov 2026 07:42:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[技嘉科技：已将据报在中国发现的受出口限制英伟达芯片追溯至马来西亚客户]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-80694551?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>该声明是为回应彭博的一篇报道。报道称，尽管华盛顿实施了出口限制，英伟达最尖端的产品之一仍被安装在上海一家数据中心。</p>]]></description>
+            <link>https://cn.wsj.com/articles/gigabytetraces-banned-nvidia-chips-reportedly-found-in-china-to-customer-in-malaysia-366ab5a7</link>
+            <guid isPermaLink="false">WP-WSJS-0004101152</guid>
+            <pubDate>Mon, 30 Nov 2026 09:56:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[欧佩克及其盟友将石油产能评估推迟至2027年]]></title>
@@ -159,20 +173,6 @@
             <link>https://cn.wsj.com/articles/opec-allies-say-war-weakens-ability-to-stabilize-markets-d5f5194b</link>
             <guid isPermaLink="false">WP-WSJS-0004100563</guid>
             <pubDate>Mon, 30 Nov 2026 00:11:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[迪士尼《魔法秘境》成好莱坞又一部票房失利的原创动画电影]]></title>
-            <description><![CDATA[<img width="1206" height="804" src="https://images.wsj.net/im-13058221?size=1.5&width=1206" class="webfeedsFeaturedVisual" alt=""/><p>这部超自然喜剧动画电影首映票房排在第三位，位列最新上映的《饥饿游戏》和《拜见岳父大人4》之后。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E8%BF%AA%E5%A3%AB%E5%B0%BC-%E9%AD%94%E6%B3%95%E7%A7%98%E5%A2%83-%E6%88%90%E5%A5%BD%E8%8E%B1%E5%9D%9E%E5%8F%88%E4%B8%80%E9%83%A8%E7%A5%A8%E6%88%BF%E5%A4%B1%E5%88%A9%E7%9A%84%E5%8E%9F%E5%88%9B%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1-688aa5a1</link>
-            <guid isPermaLink="false">WP-WSJS-0004100605</guid>
-            <pubDate>Mon, 30 Nov 2026 00:35:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[私募股权公司有了意外的债务融资新渠道：北欧债券市场]]></title>
-            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-13374188?size=1.499&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>银行人士和律师表示，多种因素正吸引更多公司转向这一鲜为人知的融资渠道，包括更可预测的借款利率和更简化的流程。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E7%A7%81%E5%8B%9F%E8%82%A1%E6%9D%83%E5%85%AC%E5%8F%B8%E6%9C%89%E4%BA%86%E6%84%8F%E5%A4%96%E7%9A%84%E5%80%BA%E5%8A%A1%E8%9E%8D%E8%B5%84%E6%96%B0%E6%B8%A0%E9%81%93-%E5%8C%97%E6%AC%A7%E5%80%BA%E5%88%B8%E5%B8%82%E5%9C%BA-eda48768</link>
-            <guid isPermaLink="false">WP-WSJS-0004099393</guid>
-            <pubDate>Sat, 28 Nov 2026 01:22:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[英伟达再曝高层恋情，女方为涉对华芯片走私案公司高管]]></title>
