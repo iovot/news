@@ -9,9 +9,9 @@
             <link>https://cn.wsj.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 23:50:31 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 07:12:45 GMT</lastBuildDate>
         <atom:link href="https://cn.wsj.com/rss-news-and-feeds/zh-hans" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 23:50:31 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 07:12:45 GMT</pubDate>
         <copyright><![CDATA[Copyright &copy; Dow Jones &amp; Company, Inc.]]></copyright>
         <language><![CDATA[zh-cn]]></language>
         <category><![CDATA[新闻]]></category>
@@ -28,123 +28,144 @@
         <category><![CDATA[华尔街日报中文网]]></category>
         <category><![CDATA[Wall Street Journal]]></category>
         <item>
-            <title><![CDATA[深谙造势之道：黄仁勋为何总能立于不败之地]]></title>
-            <description><![CDATA[<img width="1280" height="1600" src="https://images.wsj.net/im-94798287?size=0.8&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>无论已站上怎样的舞台，黄仁勋总想着迈向下一个更大的舞台。正如他的一位多年好友所说：“黄仁勋总能变出戏法，扭转局面。”</p>]]></description>
-            <link>https://cn.wsj.com/articles/jensen-huang-nvidia-ping-pong-rise-and-fall-d10428ac</link>
-            <guid isPermaLink="false">WP-WSJS-0004098163</guid>
-            <pubDate>Fri, 27 Nov 2026 07:39:00 GMT</pubDate>
+            <title><![CDATA[习近平的清洗行动令中国官员不敢施政]]></title>
+            <description><![CDATA[<img width="1280" height="855" src="https://images.wsj.net/im-74715193?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>习近平的清洗行动让中国官员深感恐惧，以至于即便面对最紧迫的问题，他们也不愿采取行动。</p>]]></description>
+            <link>https://cn.wsj.com/articles/xi-jinping-purges-china-government-da404e01</link>
+            <guid isPermaLink="false">WP-WSJS-0004100867</guid>
+            <pubDate>Mon, 30 Nov 2026 04:42:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[特朗普救不了美股，但这一招或许可以]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-90220358?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>投资者担心AI支出放缓，但这或许能止住抛售潮。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E7%89%B9%E6%9C%97%E6%99%AE%E6%95%91%E4%B8%8D%E4%BA%86%E7%BE%8E%E8%82%A1-%E4%BD%86%E8%BF%99%E4%B8%80%E6%8B%9B%E6%88%96%E8%AE%B8%E5%8F%AF%E4%BB%A5-b5cd0913</link>
-            <guid isPermaLink="false">WP-WSJS-0004098399</guid>
-            <pubDate>Fri, 27 Nov 2026 11:42:00 GMT</pubDate>
+            <title><![CDATA[中国11月经济活动依然低迷]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-35761593?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>中国11月官方制造业PMI微升至49.4，连续第二个月处于收缩区间。服务业和建筑业指标也几无改善。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD11%E6%9C%88%E7%BB%8F%E6%B5%8E%E6%B4%BB%E5%8A%A8%E4%BE%9D%E7%84%B6%E4%BD%8E%E8%BF%B7-6e250b8f</link>
+            <guid isPermaLink="false">WP-WSJS-0004100701</guid>
+            <pubDate>Mon, 30 Nov 2026 02:19:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI概念股看起来估值偏低，怀疑者称这只是幻象]]></title>
+            <description><![CDATA[<img width="1280" height="1707" src="https://images.wsj.net/im-89046053?size=0.75&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>许多投资者不信任那些导致股票估值压缩的乐观盈利预测。</p>]]></description>
+            <link>https://cn.wsj.com/articles/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-20a6f77f</link>
+            <guid isPermaLink="false">WP-WSJS-0004100671</guid>
+            <pubDate>Mon, 30 Nov 2026 02:08:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[SpaceX与特斯拉接近达成合并，马斯克商业帝国进一步整合]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-55194209?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>这项交易有望在年底前达成，将成为有史以来规模最大的企业合并交易。</p>]]></description>
+            <link>https://cn.wsj.com/articles/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-264b05c7</link>
+            <guid isPermaLink="false">WP-WSJS-0004100528</guid>
+            <pubDate>Sun, 29 Nov 2026 23:48:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[美国收紧移民政策的代价：白领人才库面临断流]]></title>
+            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-38883632?size=1.499&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>白宫限制工作签证和其他形式合法移民的举措，正给商界带来冲击。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E7%BE%8E%E5%9B%BD%E6%94%B6%E7%B4%A7%E7%A7%BB%E6%B0%91%E6%94%BF%E7%AD%96%E7%9A%84%E4%BB%A3%E4%BB%B7-%E7%99%BD%E9%A2%86%E4%BA%BA%E6%89%8D%E5%BA%93%E9%9D%A2%E4%B8%B4%E6%96%AD%E6%B5%81-fd5c9ee6</link>
+            <guid isPermaLink="false">WP-WSJS-0004100753</guid>
+            <pubDate>Mon, 30 Nov 2026 03:18:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[保守党赢得西班牙大选，为与强硬右翼联合执政铺平道路]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-67799572?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>西班牙保守派政党人民党在周日的议会选举中赢得最多席位，结束了工人社会党籍首相桑切斯长达八年的任期。</p>]]></description>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-67799572?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>保守派政党人民党在议会选举中赢得最多席位，强硬右翼政党呼声党料首次进入中央政府，这将使西班牙迎来1975年以来右翼色彩最浓的一届政府。</p>]]></description>
             <link>https://cn.wsj.com/articles/conservatives-take-lead-in-spanish-elections-1dcb2b6e</link>
             <guid isPermaLink="false">WP-WSJS-0004100504</guid>
-            <pubDate>Sun, 29 Nov 2026 23:37:00 GMT</pubDate>
+            <pubDate>Mon, 30 Nov 2026 01:19:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国股市走高，北京释放进一步稳市信号]]></title>
-            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-91174298?size=1.499&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>中国有关部门重申支持资本市场，并承诺推出稳市政策，受此影响，中国股市走高。科技股权重较大的创业板指数大涨11.6%，创下两年多来最大单日百分比涨幅。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD%E8%82%A1%E5%B8%82%E8%B5%B0%E9%AB%98-%E5%8C%97%E4%BA%AC%E9%87%8A%E6%94%BE%E8%BF%9B%E4%B8%80%E6%AD%A5%E7%A8%B3%E5%B8%82%E4%BF%A1%E5%8F%B7-4ee08bae</link>
-            <guid isPermaLink="false">WP-WSJS-0004098239</guid>
-            <pubDate>Fri, 27 Nov 2026 08:12:00 GMT</pubDate>
+            <title><![CDATA[委内瑞拉民众对特朗普的“后马杜罗时代”策略日渐失望]]></title>
+            <description><![CDATA[<img width="1280" height="881" src="https://images.wsj.net/im-87069442?size=1.453&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>一项新民调显示，委内瑞拉民众对美国支持的加拉加斯政府日益不满，迫切要求缓解经济压力并举行选举。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E5%A7%94%E5%86%85%E7%91%9E%E6%8B%89%E6%B0%91%E4%BC%97%E5%AF%B9%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84-%E5%90%8E%E9%A9%AC%E6%9D%9C%E7%BD%97%E6%97%B6%E4%BB%A3-%E7%AD%96%E7%95%A5%E6%97%A5%E6%B8%90%E5%A4%B1%E6%9C%9B-afef2917</link>
+            <guid isPermaLink="false">WP-WSJS-0004100537</guid>
+            <pubDate>Sun, 29 Nov 2026 23:54:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[对华新关税或破坏中美贸易休战局面]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-88190243?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>中国警告称，如果美国政府继续推进征收这些关税，中方可能采取反制措施。此时距离特朗普与习近平在迈阿密的会晤还有三周。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E5%AF%B9%E5%8D%8E%E6%96%B0%E5%85%B3%E7%A8%8E%E6%88%96%E7%A0%B4%E5%9D%8F%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%B1%80%E9%9D%A2-648fa96b</link>
-            <guid isPermaLink="false">WP-WSJS-0004096956</guid>
-            <pubDate>Thu, 26 Nov 2026 10:40:00 GMT</pubDate>
+            <title><![CDATA[华盛顿对AI行业的宽松时代本周或宣告落幕]]></title>
+            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-33620158?size=1.499&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>本周，英伟达重返华盛顿举办2026年大会，黄仁勋也将重返，并直面国会监督与监管收紧的严厉审视。</p>]]></description>
+            <link>https://cn.wsj.com/articles/the-week-that-will-show-washingtons-ai-party-is-over-ccee280a</link>
+            <guid isPermaLink="false">WP-WSJS-0004100573</guid>
+            <pubDate>Mon, 30 Nov 2026 00:30:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国打击伊朗附近一艘试图突破封锁的船只]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-15730861?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>这标志着伊朗规避令其经济承压的海上封锁的举动出现了最新升级。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97%E9%99%84%E8%BF%91%E4%B8%80%E8%89%98%E8%AF%95%E5%9B%BE%E7%AA%81%E7%A0%B4%E5%B0%81%E9%94%81%E7%9A%84%E8%88%B9%E5%8F%AA-f9450ece</link>
-            <guid isPermaLink="false">WP-WSJS-0004099331</guid>
-            <pubDate>Sat, 28 Nov 2026 00:25:00 GMT</pubDate>
+            <title><![CDATA[俄罗斯没收更多私人资产，连普京的效忠者也未幸免]]></title>
+            <description><![CDATA[<img width="1280" height="838" src="https://images.wsj.net/im-58170484?size=1.527&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>俄罗斯加速推动企业国有化，既为战争筹资，也让普京的核心圈子获益。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E4%BF%84%E7%BD%97%E6%96%AF%E6%B2%A1%E6%94%B6%E6%9B%B4%E5%A4%9A%E7%A7%81%E4%BA%BA%E8%B5%84%E4%BA%A7-%E8%BF%9E%E6%99%AE%E4%BA%AC%E7%9A%84%E6%95%88%E5%BF%A0%E8%80%85%E4%B9%9F%E6%9C%AA%E5%B9%B8%E5%85%8D-e95aaf6d</link>
+            <guid isPermaLink="false">WP-WSJS-0004100716</guid>
+            <pubDate>Mon, 30 Nov 2026 02:29:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国祭出破局一招，在与中国的AI博弈中占得上风]]></title>
-            <description><![CDATA[<img width="1280" height="1280" src="https://images.wsj.net/im-90621636?size=1&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>美国政府通过更新出口规则，堵住了一个漏洞。此前，中国公司可借助这一漏洞远程使用海外、尤其是马来西亚的英伟达芯片，获取大量算力。</p>]]></description>
-            <link>https://cn.wsj.com/articles/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-1e9a80d5</link>
-            <guid isPermaLink="false">WP-WSJS-0004097987</guid>
-            <pubDate>Fri, 27 Nov 2026 02:56:00 GMT</pubDate>
+            <title><![CDATA[砸下数百亿美元押注纯电后，全球车企纷纷掉头抢滩混动市场]]></title>
+            <description><![CDATA[<img width="1280" height="787" src="https://images.wsj.net/im-08153632?size=1.626&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>在耗时近十年时间向电动汽车转型失利后，汽车行业发现，大批量推出混合动力汽车并非易事。</p>]]></description>
+            <link>https://cn.wsj.com/articles/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-34a0c6f4</link>
+            <guid isPermaLink="false">WP-WSJS-0004100634</guid>
+            <pubDate>Mon, 30 Nov 2026 01:38:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[英伟达再曝高层恋情，女方为涉对华芯片走私案公司高管]]></title>
-            <description><![CDATA[<img width="1280" height="1920" src="https://images.wsj.net/im-02809795?size=0.6&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>黄仁勋在英伟达的长期得力助手曾与Super Micro一位高管交往数年，现在两人已成婚。女方今年早些时候离开了被卷入中国走私芯片案的前东家。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%86%8D%E6%9B%9D%E9%AB%98%E5%B1%82%E6%81%8B%E6%83%85-%E5%A5%B3%E6%96%B9%E4%B8%BA%E6%B6%89%E5%8D%8E%E8%8A%AF%E7%89%87%E8%B5%B0%E7%A7%81%E6%A1%88%E5%85%AC%E5%8F%B8%E9%AB%98%E7%AE%A1-f6dabfec</link>
-            <guid isPermaLink="false">WP-WSJS-0004096655</guid>
-            <pubDate>Thu, 26 Nov 2026 05:02:00 GMT</pubDate>
+            <title><![CDATA[稳定的就业市场为何让人如此沮丧？]]></title>
+            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-10148177?size=1.499&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>几乎所有想要工作的人都有一份工作，但在表面之下，岗位流动停滞却意味着，劳动者在同一份工作上待得更久，职位空缺也更加少见。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E7%A8%B3%E5%AE%9A%E7%9A%84%E5%B0%B1%E4%B8%9A%E5%B8%82%E5%9C%BA%E4%B8%BA%E4%BD%95%E8%AE%A9%E4%BA%BA%E5%A6%82%E6%AD%A4%E6%B2%AE%E4%B8%A7-0fce0184</link>
+            <guid isPermaLink="false">WP-WSJS-0004100849</guid>
+            <pubDate>Mon, 30 Nov 2026 04:10:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国军队的威严表象与实战落差]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-74715193?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>一份基于对六个国家和地区逾百名官员访谈的新报告，勾勒出中国军队强大表象背后的短板。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD%E5%86%9B%E9%98%9F%E7%9A%84%E5%A8%81%E4%B8%A5%E8%A1%A8%E8%B1%A1%E4%B8%8E%E5%AE%9E%E6%88%98%E8%90%BD%E5%B7%AE-02ecbfda</link>
-            <guid isPermaLink="false">WP-WSJS-0004093367</guid>
-            <pubDate>Wed, 25 Nov 2026 02:15:00 GMT</pubDate>
+            <title><![CDATA[印度种姓普查掀起平权政策政治角力]]></title>
+            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-76830593?size=1.499&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>印度政府正着手开展大规模种姓普查，引发围绕就业和入学配额的摩擦。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E5%8D%B0%E5%BA%A6%E7%A7%8D%E5%A7%93%E6%99%AE%E6%9F%A5%E6%8E%80%E8%B5%B7%E5%B9%B3%E6%9D%83%E6%94%BF%E7%AD%96%E6%94%BF%E6%B2%BB%E8%A7%92%E5%8A%9B-eed982ad</link>
+            <guid isPermaLink="false">WP-WSJS-0004100943</guid>
+            <pubDate>Mon, 30 Nov 2026 05:52:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[又一个战时寒冬来临，基辅居民权衡是否最终该离开]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-01372393?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>俄罗斯猛烈轰炸发电厂，让基辅居民的日常生活变成求生考验。“挨冻也好，挨饿也好，我自己都能挺过去，但我有孩子，我是在为他做这个选择。”</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E5%8F%88%E4%B8%80%E4%B8%AA%E6%88%98%E6%97%B6%E5%AF%92%E5%86%AC%E6%9D%A5%E4%B8%B4-%E5%9F%BA%E8%BE%85%E5%B1%85%E6%B0%91%E7%BB%88%E4%BA%8E%E5%BC%80%E5%A7%8B%E6%9D%83%E8%A1%A1%E5%8E%BB%E7%95%99-33ffc515</link>
-            <guid isPermaLink="false">WP-WSJS-0004097854</guid>
-            <pubDate>Fri, 27 Nov 2026 01:17:00 GMT</pubDate>
+            <title><![CDATA[智能眼镜正走进职场，你的办公室准备好了吗？]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-04716404?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>这一可穿戴设备让隐秘录制变得容易，给雇主带来特有的隐私和法律风险。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E6%99%BA%E8%83%BD%E7%9C%BC%E9%95%9C%E6%AD%A3%E8%B5%B0%E8%BF%9B%E8%81%8C%E5%9C%BA-%E4%BD%A0%E7%9A%84%E5%8A%9E%E5%85%AC%E5%AE%A4%E5%87%86%E5%A4%87%E5%A5%BD%E4%BA%86%E5%90%97-926c1cdf</link>
+            <guid isPermaLink="false">WP-WSJS-0004100813</guid>
+            <pubDate>Mon, 30 Nov 2026 03:36:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[欧洲已选定新任央行行长，他的执掌之路面临挑战]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-34007841?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>西班牙技术官员德科斯被选定出任下一任欧洲央行行长。</p>]]></description>
-            <link>https://cn.wsj.com/articles/europe-has-picked-a-new-central-bank-chief-hes-in-for-a-bumpy-ride-8a60387c</link>
-            <guid isPermaLink="false">WP-WSJS-0004097780</guid>
-            <pubDate>Thu, 26 Nov 2026 23:34:00 GMT</pubDate>
+            <title><![CDATA[一想到删照片就焦虑？你可能是数字囤积者]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-70795150?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>长期囤积旧文件和未读邮件、不愿清理，可能增加遭受黑客攻击的风险。</p>]]></description>
+            <link>https://cn.wsj.com/articles/digital-hoarding-cybersecurity-risks-ac8514a0</link>
+            <guid isPermaLink="false">WP-WSJS-0004100966</guid>
+            <pubDate>Mon, 30 Nov 2026 06:21:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[昔日许诺捐出收入的10%，如今他们已成为AI亿万富豪]]></title>
-            <description><![CDATA[<img width="1280" height="855" src="https://images.wsj.net/im-39344365?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>一项最初由23人发起的慈善捐赠承诺如今已扩大为一场全球运动，对整个AI行业（尤其是 Anthropic）产生了深远影响。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E6%98%94%E6%97%A5%E8%AE%B8%E8%AF%BA%E6%8D%90%E5%87%BA%E6%94%B6%E5%85%A5%E7%9A%8410-%E5%A6%82%E4%BB%8A%E4%BB%96%E4%BB%AC%E5%B7%B2%E6%88%90%E4%B8%BAai%E4%BA%BF%E4%B8%87%E5%AF%8C%E8%B1%AA-1afc9271</link>
-            <guid isPermaLink="false">WP-WSJS-0004098159</guid>
-            <pubDate>Fri, 27 Nov 2026 06:47:00 GMT</pubDate>
+            <title><![CDATA[航校飞机频频丧失动力，根源是一种蓝色黏稠物]]></title>
+            <description><![CDATA[<img width="1280" height="960" src="https://images.wsj.net/im-69210777?size=1.333&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>奥本大学的一个小团队帮助揭露了一个影响全球约8,000架飞机的设计缺陷。</p>]]></description>
+            <link>https://cn.wsj.com/articles/blue-goo-flight-school-plane-crash-364acde2</link>
+            <guid isPermaLink="false">WP-WSJS-0004100938</guid>
+            <pubDate>Mon, 30 Nov 2026 06:41:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[无房可租，房客难逐：透视西班牙住房危机]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-15290940?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>本周末，西班牙政府可能成为欧洲首个因住房成本问题而倒台的政府。近期围绕住房问题的大规模抗议活动促使左翼首相桑切斯宣布提前举行选举。</p>]]></description>
-            <link>https://cn.wsj.com/articles/spain-housing-crisis-1e57de90</link>
-            <guid isPermaLink="false">WP-WSJS-0004098100</guid>
-            <pubDate>Fri, 27 Nov 2026 05:49:00 GMT</pubDate>
+            <title><![CDATA[投资者大举押注AI制药，却被生物学难倒]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-33597553?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>对人工智能来说，药物发现的复杂程度甚至还要超过数学难题。瓶颈不在于设计药物，而在于知道应该瞄准什么靶点。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E6%8A%95%E8%B5%84%E8%80%85%E5%A4%A7%E4%B8%BE%E6%8A%BC%E6%B3%A8ai%E5%88%B6%E8%8D%AF-%E5%8D%B4%E8%A2%AB%E7%94%9F%E7%89%A9%E5%AD%A6%E9%9A%BE%E5%80%92-8b99c447</link>
+            <guid isPermaLink="false">WP-WSJS-0004100652</guid>
+            <pubDate>Mon, 30 Nov 2026 01:50:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[为何这么多大学生在读体育商业专业？]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-46337410?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>对专业技能的旺盛需求正在重塑全美各地的商科专业。白领岗位招聘信息总量较2020年初减少了约3%，体育行业却增长了50%。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%A4%9A%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9C%A8%E8%AF%BB%E4%BD%93%E8%82%B2%E5%95%86%E4%B8%9A%E4%B8%93%E4%B8%9A-03cd4558</link>
-            <guid isPermaLink="false">WP-WSJS-0004097929</guid>
-            <pubDate>Fri, 27 Nov 2026 02:13:00 GMT</pubDate>
+            <title><![CDATA[World Liberty加密代币暴跌50%，特朗普家族项目再遭重创]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-68164485?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>美国总统特朗普家族的旗舰加密货币项目World Liberty Financial刚刚经历了一个动荡的周末，其主要加密代币价值缩水一半。</p>]]></description>
+            <link>https://cn.wsj.com/articles/world-liberty%E5%8A%A0%E5%AF%86%E4%BB%A3%E5%B8%81%E6%9A%B4%E8%B7%8C50-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%B6%E6%97%8F%E9%A1%B9%E7%9B%AE%E5%86%8D%E9%81%AD%E9%87%8D%E5%88%9B-528abda9</link>
+            <guid isPermaLink="false">WP-WSJS-0004100574</guid>
+            <pubDate>Mon, 30 Nov 2026 00:16:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[全球存储芯片争夺战愈演愈烈，假日购物者面临涨价之痛]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-89313949?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>全球芯片供应短缺令企业四处抢购。这场供应危机意味着今年假日礼物会更贵，黑色星期五的优惠也更具吸引力。</p>]]></description>
-            <link>https://cn.wsj.com/articles/memory-chip-shortage-ai-electronics-prices-9904d40c</link>
-            <guid isPermaLink="false">WP-WSJS-0004096744</guid>
-            <pubDate>Thu, 26 Nov 2026 06:43:00 GMT</pubDate>
+            <title><![CDATA[韩国启动数十亿美元出资催缴以稳定市场]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-00389067?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>韩国已要求金融机构向六年前设立的一只市场稳定基金缴付此前承诺的出资，凸显出该国对股市波动日益加深的担忧。</p>]]></description>
+            <link>https://cn.wsj.com/articles/south-korea-initiates-multibillion-dollar-capital-call-to-stabilize-markets-389145d0</link>
+            <guid isPermaLink="false">WP-WSJS-0004100930</guid>
+            <pubDate>Mon, 30 Nov 2026 05:33:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[拜耳拟向中国药品生产基地投资至多5亿欧元]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-85817950?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>拜耳表示，计划投资不超过5亿欧元，扩建在中国的一处药品生产基地。这将是该公司迄今在华规模最大的制药业务投资。</p>]]></description>
-            <link>https://cn.wsj.com/articles/bayerto-invest-up-to-549-million-in-china-drug-manufacturing-site-d6ade304</link>
-            <guid isPermaLink="false">WP-WSJS-0004097756</guid>
-            <pubDate>Thu, 26 Nov 2026 23:19:00 GMT</pubDate>
+            <title><![CDATA[欧佩克及其盟友将石油产能评估推迟至2027年]]></title>
+            <description><![CDATA[<img width="1280" height="870" src="https://images.wsj.net/im-04667082?size=1.471&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>欧佩克+将对各成员国产油能力的评估推迟至明年。目前，该联盟正努力应对围绕产能的内部分歧，以及伊朗战争带来的不确定性。</p>]]></description>
+            <link>https://cn.wsj.com/articles/opec-allies-say-war-weakens-ability-to-stabilize-markets-d5f5194b</link>
+            <guid isPermaLink="false">WP-WSJS-0004100563</guid>
+            <pubDate>Mon, 30 Nov 2026 00:11:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国“撞脸”SUV出海，借鉴与侵权的边界在哪？]]></title>
-            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-35561079?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>捷豹路虎指控比亚迪热门SUV钛7是对旗下路虎卫士车型的“无耻抄袭”。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD-%E6%92%9E%E8%84%B8-suv%E5%87%BA%E6%B5%B7-%E5%80%9F%E9%89%B4%E4%B8%8E%E4%BE%B5%E6%9D%83%E7%9A%84%E8%BE%B9%E7%95%8C%E5%9C%A8%E5%93%AA-975ee858</link>
-            <guid isPermaLink="false">WP-WSJS-0004093635</guid>
-            <pubDate>Wed, 25 Nov 2026 07:15:00 GMT</pubDate>
+            <title><![CDATA[迪士尼《魔法秘境》成好莱坞又一部票房失利的原创动画电影]]></title>
+            <description><![CDATA[<img width="1206" height="804" src="https://images.wsj.net/im-13058221?size=1.5&width=1206" class="webfeedsFeaturedVisual" alt=""/><p>这部超自然喜剧动画电影首映票房排在第三位，位列最新上映的《饥饿游戏》和《拜见岳父大人4》之后。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E8%BF%AA%E5%A3%AB%E5%B0%BC-%E9%AD%94%E6%B3%95%E7%A7%98%E5%A2%83-%E6%88%90%E5%A5%BD%E8%8E%B1%E5%9D%9E%E5%8F%88%E4%B8%80%E9%83%A8%E7%A5%A8%E6%88%BF%E5%A4%B1%E5%88%A9%E7%9A%84%E5%8E%9F%E5%88%9B%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1-688aa5a1</link>
+            <guid isPermaLink="false">WP-WSJS-0004100605</guid>
+            <pubDate>Mon, 30 Nov 2026 00:35:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[私募股权公司有了意外的债务融资新渠道：北欧债券市场]]></title>
@@ -154,18 +175,32 @@
             <pubDate>Sat, 28 Nov 2026 01:22:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[全球石油过剩扩大且霍尔木兹海峡风险犹存，OPEC及其盟友面临艰难抉择]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-20674948?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>在全球石油供应过剩可能扩大、中东能源供应持续面临威胁的背景下，欧佩克及其盟友准备在周日的会议上制定2027年的产量目标，届时将面临艰难权衡。</p>]]></description>
-            <link>https://cn.wsj.com/articles/opec-allies-face-tough-choices-as-surplus-builds-hormuz-risks-persist-5e254c3a</link>
-            <guid isPermaLink="false">WP-WSJS-0004097818</guid>
-            <pubDate>Fri, 27 Nov 2026 00:18:00 GMT</pubDate>
+            <title><![CDATA[英伟达再曝高层恋情，女方为涉对华芯片走私案公司高管]]></title>
+            <description><![CDATA[<img width="1280" height="1920" src="https://images.wsj.net/im-02809795?size=0.6&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>黄仁勋在英伟达的长期得力助手曾与Super Micro一位高管交往数年，现在两人已成婚。女方今年早些时候离开了被卷入中国走私芯片案的前东家。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%86%8D%E6%9B%9D%E9%AB%98%E5%B1%82%E6%81%8B%E6%83%85-%E5%A5%B3%E6%96%B9%E4%B8%BA%E6%B6%89%E5%8D%8E%E8%8A%AF%E7%89%87%E8%B5%B0%E7%A7%81%E6%A1%88%E5%85%AC%E5%8F%B8%E9%AB%98%E7%AE%A1-f6dabfec</link>
+            <guid isPermaLink="false">WP-WSJS-0004096655</guid>
+            <pubDate>Thu, 26 Nov 2026 05:02:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[阿申布伦纳旗下Situational Awareness第三季度亏损65%]]></title>
-            <description><![CDATA[<img width="1280" height="1280" src="https://images.wsj.net/im-27526714?size=1&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>夏季，在利用借款加码的AI押注失利后，该基金一度濒临崩溃。</p>]]></description>
-            <link>https://cn.wsj.com/articles/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-b83d2fd9</link>
-            <guid isPermaLink="false">WP-WSJS-0004096321</guid>
-            <pubDate>Thu, 26 Nov 2026 00:58:00 GMT</pubDate>
+            <title><![CDATA[昔日许诺捐出收入的10%，如今他们已成为AI亿万富豪]]></title>
+            <description><![CDATA[<img width="1280" height="855" src="https://images.wsj.net/im-39344365?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>一项最初由23人发起的慈善捐赠承诺如今已扩大为一场全球运动，对整个AI行业（尤其是 Anthropic）产生了深远影响。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E6%98%94%E6%97%A5%E8%AE%B8%E8%AF%BA%E6%8D%90%E5%87%BA%E6%94%B6%E5%85%A5%E7%9A%8410-%E5%A6%82%E4%BB%8A%E4%BB%96%E4%BB%AC%E5%B7%B2%E6%88%90%E4%B8%BAai%E4%BA%BF%E4%B8%87%E5%AF%8C%E8%B1%AA-1afc9271</link>
+            <guid isPermaLink="false">WP-WSJS-0004098159</guid>
+            <pubDate>Fri, 27 Nov 2026 06:47:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[中国军队的威严表象与实战落差]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-74715193?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>一份基于对六个国家和地区逾百名官员访谈的新报告，勾勒出中国军队强大表象背后的短板。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E4%B8%AD%E5%9B%BD%E5%86%9B%E9%98%9F%E7%9A%84%E5%A8%81%E4%B8%A5%E8%A1%A8%E8%B1%A1%E4%B8%8E%E5%AE%9E%E6%88%98%E8%90%BD%E5%B7%AE-02ecbfda</link>
+            <guid isPermaLink="false">WP-WSJS-0004093367</guid>
+            <pubDate>Wed, 25 Nov 2026 02:15:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[对华新关税或破坏中美贸易休战局面]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-88190243?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>中国警告称，如果美国政府继续推进征收这些关税，中方可能采取反制措施。此时距离特朗普与习近平在迈阿密的会晤还有三周。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E5%AF%B9%E5%8D%8E%E6%96%B0%E5%85%B3%E7%A8%8E%E6%88%96%E7%A0%B4%E5%9D%8F%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%B1%80%E9%9D%A2-648fa96b</link>
+            <guid isPermaLink="false">WP-WSJS-0004096956</guid>
+            <pubDate>Thu, 26 Nov 2026 10:40:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[哈佛最火人文课程的阅读书单]]></title>
@@ -182,32 +217,11 @@
             <pubDate>Thu, 26 Nov 2026 03:13:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[七张图表解析全球年轻人为何对经济现状心怀不满]]></title>
-            <description><![CDATA[<img width="1280" height="855" src="https://images.wsj.net/im-68130525?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>全球年轻人抗议的背后是他们的共同担忧：获得优质教育、找到好工作、有个安身之所，这些成年生活的里程碑正离他们越来越远。</p>]]></description>
-            <link>https://cn.wsj.com/articles/these-charts-show-why-young-people-across-the-world-are-fed-up-with-the-economy-b5a55ecb</link>
-            <guid isPermaLink="false">WP-WSJS-0004077774</guid>
-            <pubDate>Thu, 19 Nov 2026 01:54:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[我们该如何抵御退休后的通胀风险]]></title>
-            <description><![CDATA[<img width="1280" height="854" src="https://images.wsj.net/im-67080395?size=1.499&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>我们发现，要避免不断上涨的物价毁掉我们的退休生活其实并不难。很重要的一个原因是：我们有时间了。</p>]]></description>
-            <link>https://cn.wsj.com/articles/inflation-proofed-retirement-56516a26</link>
-            <guid isPermaLink="false">WP-WSJS-0004097914</guid>
-            <pubDate>Fri, 27 Nov 2026 02:03:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[黄仁勋夫妇巨额财富构成一览]]></title>
-            <description><![CDATA[<img width="1280" height="856" src="https://images.wsj.net/im-73215617?size=1.495&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>两人控制着8.7亿股英伟达股票，其中包括通过信托及其他实体控制的股份，价值超过1,090亿美元。</p>]]></description>
-            <link>https://cn.wsj.com/articles/%E9%BB%84%E4%BB%81%E5%8B%8B%E5%A4%AB%E5%A6%87%E5%B7%A8%E9%A2%9D%E8%B4%A2%E5%AF%8C%E6%9E%84%E6%88%90%E4%B8%80%E8%A7%88-6d98a5ae</link>
-            <guid isPermaLink="false">WP-WSJS-0004086623</guid>
-            <pubDate>Mon, 23 Nov 2026 04:28:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[白宫紧急斡旋幕后：特朗普如何推动黄仁勋重返英伟达]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-75957786?size=1.5&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>特朗普明确表示他希望黄仁勋复职；他称赞了英伟达的决定，称市场反应证明此举正确。</p>]]></description>
-            <link>https://cn.wsj.com/articles/nvidia-jensen-huang-white-house-f427b5cb</link>
-            <guid isPermaLink="false">WP-WSJS-0004090334</guid>
-            <pubDate>Tue, 24 Nov 2026 06:03:00 GMT</pubDate>
+            <title><![CDATA[越来越多美国人独自养老，四个人分享应对之道]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-23445952?size=0.99&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>独自度过老年的人要面对的挑战更多。我们询问了四位独自养老者，了解他们如何应对。</p>]]></description>
+            <link>https://cn.wsj.com/articles/aging-alone-advice-seniors-621488ab</link>
+            <guid isPermaLink="false">WP-WSJS-0004100805</guid>
+            <pubDate>Mon, 30 Nov 2026 03:36:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[我想弄清几岁退休最合适，结果现在得干一辈子了]]></title>
@@ -217,18 +231,11 @@
             <pubDate>Thu, 26 Nov 2026 23:57:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[乌克兰袭击行动内幕：一艘停靠利比亚的俄罗斯军舰是如何被击沉的]]></title>
-            <description><![CDATA[<img width="1280" height="681" src="https://images.wsj.net/im-05212564?size=1.88&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>据知情人士透露，驻扎在利比亚的乌克兰特种部队数月来一直在研究俄罗斯军舰和商船的动向。</p>]]></description>
-            <link>https://cn.wsj.com/articles/inside-the-ukrainian-attack-that-sank-russian-warship-docked-in-libya-42fc856e</link>
-            <guid isPermaLink="false">WP-WSJS-0004089622</guid>
-            <pubDate>Mon, 23 Nov 2026 23:43:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[黄乐丈夫依托中国政府支持建起数据中心帝国]]></title>
-            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-05885753?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>在黄乐与英伟达前CEO黄仁勋交往期间，她的丈夫康伟则在中国搭建起规模庞大的数据中心网络。</p>]]></description>
-            <link>https://cn.wsj.com/articles/alice-huangs-husband-built-a-data-center-empire-backed-by-the-chinese-state-e8b4bf41</link>
-            <guid isPermaLink="false">WP-WSJS-0004071279</guid>
-            <pubDate>Tue, 17 Nov 2026 13:02:00 GMT</pubDate>
+            <title><![CDATA[为何这么多大学生在读体育商业专业？]]></title>
+            <description><![CDATA[<img width="1280" height="853" src="https://images.wsj.net/im-46337410?size=1.501&width=1280" class="webfeedsFeaturedVisual" alt=""/><p>对专业技能的旺盛需求正在重塑全美各地的商科专业。白领岗位招聘信息总量较2020年初减少了约3%，体育行业却增长了50%。</p>]]></description>
+            <link>https://cn.wsj.com/articles/%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%A4%9A%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9C%A8%E8%AF%BB%E4%BD%93%E8%82%B2%E5%95%86%E4%B8%9A%E4%B8%93%E4%B8%9A-03cd4558</link>
+            <guid isPermaLink="false">WP-WSJS-0004097929</guid>
+            <pubDate>Fri, 27 Nov 2026 02:13:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[迈克尔·杰克逊传记电影所遮蔽的丑陋事实]]></title>
